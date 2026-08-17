@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../screens/about_osho_screen.dart';
 import '../screens/ashram_screen.dart';
 import '../screens/book_screen.dart';
+import '../screens/books_screen.dart';
 import '../screens/contact_screen.dart';
 import '../screens/faq_screen.dart';
 import '../screens/home_screen.dart';
@@ -56,6 +57,7 @@ class AppDrawer extends StatelessWidget {
             _tile(context, Icons.auto_awesome_outlined, 'About Osho', const AboutOshoScreen()),
             _tile(context, Icons.person_outline, 'Swami Anand Arun', const SwamiAnandArunScreen()),
             _tile(context, Icons.event_outlined, 'Programs', const ProgramsScreen()),
+            _tile(context, Icons.menu_book_outlined, 'Books', const BooksScreen()),
             _tile(context, Icons.hotel_outlined, 'Book a Visit', const BookScreen()),
             _tile(context, Icons.help_outline, 'FAQ', const FaqScreen()),
             _tile(context, Icons.mail_outline, 'Contact', const ContactScreen()),

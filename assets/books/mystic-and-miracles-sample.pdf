@@ -1,0 +1,87 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 804 >>
+stream
+BT /F2 20 Tf 72 720 Td (Mystic & Miracles \(Sample\)) Tj ET
+BT /F1 11 Tf 72 686 Td
+(This is a placeholder PDF bundled with the Osho Tapoban app to prove out the in-app reader) Tj
+0 -16 Td
+(end to end.) Tj
+0 -16 Td
+() Tj
+0 -16 Td
+(No real book text has been supplied yet. Osho Tapoban's own website features this title by) Tj
+0 -16 Td
+(Swami Anand Arun with the line "An exploration into the unknown dimensions of spiritual) Tj
+0 -16 Td
+(experience," but does not publish the book's contents online.) Tj
+0 -16 Td
+() Tj
+0 -16 Td
+(Replace this file at assets/books/mystic-and-miracles-sample.pdf with the real manuscript) Tj
+0 -16 Td
+(\(or any PDF\) and the reader will show it exactly the same way -- nothing else in the app) Tj
+0 -16 Td
+(needs to change.) Tj
+ET
+BT /F1 9 Tf 266.0 42 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 541 >>
+stream
+BT /F2 20 Tf 72 720 Td (How to swap in the real book) Tj ET
+BT /F1 11 Tf 72 686 Td
+(1. Drop the real PDF into assets/books/.) Tj
+0 -16 Td
+() Tj
+0 -16 Td
+(2. Update pdfAssetPath for the matching Book entry in lib/data/book_repository.dart.) Tj
+0 -16 Td
+() Tj
+0 -16 Td
+(3. Add the file path to the assets: list in pubspec.yaml if it is a new filename.) Tj
+0 -16 Td
+() Tj
+0 -16 Td
+(4. Rebuild via Codemagic. The reader itself \(page view, zoom, page indicator\) needs no) Tj
+0 -16 Td
+(changes.) Tj
+ET
+BT /F1 9 Tf 266.0 42 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+0000001311 00000 n 
+0000001447 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+2039
+%%EOF

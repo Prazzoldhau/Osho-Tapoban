@@ -9,6 +9,7 @@ import '../widgets/section_header.dart';
 import 'about_osho_screen.dart';
 import 'ashram_screen.dart';
 import 'book_screen.dart';
+import 'books_screen.dart';
 import 'faq_screen.dart';
 import 'program_detail_screen.dart';
 import 'programs_screen.dart';
@@ -166,6 +167,7 @@ class _QuickNavGrid extends StatelessWidget {
       _NavItem(Icons.auto_awesome_outlined, 'About Osho', (c) => const AboutOshoScreen()),
       _NavItem(Icons.person_outline, 'Swami Anand Arun', (c) => const SwamiAnandArunScreen()),
       _NavItem(Icons.event_outlined, 'Programs', (c) => const ProgramsScreen()),
+      _NavItem(Icons.menu_book_outlined, 'Books', (c) => const BooksScreen()),
       _NavItem(Icons.hotel_outlined, 'Book a Visit', (c) => const BookScreen()),
       _NavItem(Icons.help_outline, 'FAQ', (c) => const FaqScreen()),
     ];

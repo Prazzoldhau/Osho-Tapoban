@@ -14,6 +14,10 @@ local Flutter SDK is required to work on this repo.
 - **Book a Visit** — collects the same info as the site's booking form, then
   hands it to WhatsApp or email (there's no booking API yet — the real site
   itself confirms bookings by reception, not checkout).
+- **Books** — an in-app PDF reader (`pdfx`). tapoban.com doesn't publish any
+  book content online, so the one real title it names (*Mystic & Miracles*
+  by Swami Anand Arun) opens a clearly-labeled placeholder PDF proving the
+  reader end-to-end. See "Adding a real book" below.
 - **Reminders** — local, on-device notifications the day before a program
   starts. No server involved.
 - **Quick-contact bar** — one-tap Call / WhatsApp / Email, since that's how
@@ -40,6 +44,16 @@ It will:
 
 Artifacts (`.apk` / `.aab`) are emailed to the configured recipient on
 success or failure.
+
+## Adding a real book
+
+1. Drop the PDF into `assets/books/`.
+2. Add its path to `pdfAssetPath` on the matching `Book` entry in
+   `lib/data/book_repository.dart` (or add a new `Book`).
+3. If it's a new filename, no pubspec change is needed — `assets/books/` is
+   already declared as a folder in `pubspec.yaml`, so anything dropped in
+   there gets bundled automatically.
+4. Rebuild via Codemagic. `PdfReaderScreen` needs no changes.
 
 ## App identity
 

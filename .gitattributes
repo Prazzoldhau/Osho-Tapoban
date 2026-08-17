@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Never line-ending-normalize binary assets.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.jks binary
+*.keystore binary
